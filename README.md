@@ -37,7 +37,8 @@
 
 | Projeto | O que é | Stack |
 |:--|:--|:--|
-| [**MoneyX**](https://github.com/ArthurCoode/MoneyX) | Gateway de pagamentos Pix *(em desenvolvimento)* | Java 21 · Spring Boot · PostgreSQL · Flyway · Testcontainers |
+| [**DevGuard**](https://github.com/ArthurCoode/DevGuard) | SaaS B2B de confiabilidade: liga eventos, dados e PRs do GitHub e diagnostica problemas por regras | Java 25 · Spring Boot 4 · PostgreSQL · Next.js 16 · Playwright |
+| [**MoneyX**](https://github.com/ArthurCoode/MoneyX) | Gateway de pagamentos Pix *(em desenvolvimento)* | Java 25 · Spring Boot 4 · PostgreSQL · Next.js · Testcontainers |
 | [**Agendly**](https://github.com/ArthurCoode/Agendly) | Agendamentos online com controle de concorrência (`lockForUpdate`) | Laravel 13 · Filament 5 · PHPUnit |
 | [**Pulso**](https://github.com/ArthurCoode/Pulso) | Monitor de uptime com status page pública e alertas | Laravel · Filas · SQLite |
 | [**Foco Hotel API**](https://github.com/ArthurCoode/desafio-foco-hotel-api) | API de hotéis, quartos e reservas com importação de XML | Laravel · Docker |
@@ -53,7 +54,7 @@
 
 <p align="center"><b>Frontend</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend" />
 </p>
 
 <p align="center"><b>Banco de Dados & Infra</b></p>
